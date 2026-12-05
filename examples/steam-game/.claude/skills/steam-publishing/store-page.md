@@ -18,7 +18,7 @@ Sizes checked 2026-10-30 against the [standard assets](https://partner.steamgame
 
 ## Copy
 
-Draft in `games/<slug>/store/`, and a human approves it before it goes up. Write the short description, the about text, the feature list, tags and system requirements. List only what is in the build, and leave out links to other sites.
+Draft in `games/<slug>/store/`, and a human approves it before it goes up. Write the short description, the about text, the feature list, tags, and system requirements. List only what is in the build, and leave out links to other sites.
 
 ## Filling the page
 
