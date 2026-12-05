@@ -24,7 +24,7 @@ Track each game in `games/<slug>/LAUNCH.md`. Tick off phases there with dates an
 ## Phase 4: build
 
 1. Run `tools/release upload games/<slug> --preview`, then upload to `staging`.
-2. Install from `staging` on a real Steam client and check launch, overlay and achievements.
+2. Install from `staging` on a real Steam client and check launch, overlay, and achievements.
 3. Set the build live on the default branch in Steamworks, then mark it ready for review.
 
 ## Phase 5: release (a human presses the button)

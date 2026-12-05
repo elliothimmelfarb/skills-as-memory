@@ -11,8 +11,8 @@ Where a fictional studio makes Godot games and ships them to Steam. Each game is
 
 ## Rules that hold in every session
 
-- A human pays fees, accepts agreements, approves store copy and presses Release.
-- Never type a password, bank number or tax ID into a website.
+- A human pays fees, accepts agreements, approves store copy, and presses Release.
+- Never type a password, bank number, or tax ID into a website.
 
 ## What we learn lives in skills
 

@@ -20,5 +20,5 @@ Run both before committing. The script uses only the Python standard library, an
 
 - Follow the pattern the guide describes. If an edit needs a new rule, put it in the file where it is used.
 - The README uses plain sentences, with no em dashes and no slogans.
-- Examples stay fictional: no real people, clients, accounts, app IDs or personal paths.
+- Examples stay fictional: no real people, clients, accounts, app IDs, or personal paths.
 - Do not paste text from other people's skills. Write it fresh.
